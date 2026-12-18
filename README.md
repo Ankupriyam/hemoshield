@@ -85,5 +85,4 @@ Restart uvicorn after changing `.env`.
 - WebSocket ` /ws/stream` for liveness
 
 ## Repo
-
-https://github.com/shubh000015/hemoshield
+https://github.com/Ankupriyam/hemoshield
